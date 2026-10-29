@@ -1,0 +1,1 @@
+[clawd-statusbar](https://github.com/itsomidho/clawd-statusbar) · [releases](https://github.com/itsomidho/clawd-statusbar/releases) · part of the [clawd family](https://github.com/itsomidho/clawd-statusbar/wiki/Installation#the-clawd-family) · MIT
