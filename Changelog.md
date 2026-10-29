@@ -1,5 +1,10 @@
 Every release of clawd-statusbar, newest first, as published on [GitHub](https://github.com/itsomidho/clawd-statusbar/releases).
 
+## v1.10.0 · 2026-10-29
+
+- When nothing has come back from the API for 15 seconds, as while Claude Code retries an API error, Clawd stops cooking: he stands still with the pan off the heat and the word beside him says "no reply", in yellow, until the reply starts or the turn ends.
+- Only the reply itself counts as a sign of life (text, thinking, tool calls, a tool starting or ending), not the engine's retry markers.
+
 ## v1.9.0 · 2026-10-28
 
 - The folder shortens first (~/…/project, then project) and a long branch is cut with … instead of being dropped.

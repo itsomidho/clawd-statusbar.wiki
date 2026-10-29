@@ -1,4 +1,4 @@
-**[clawd-statusbar](https://github.com/itsomidho/clawd-statusbar/wiki/)** 1.9.0
+**[clawd-statusbar](https://github.com/itsomidho/clawd-statusbar/wiki/)** 1.10.0
 
 - [Installation](https://github.com/itsomidho/clawd-statusbar/wiki/Installation)
 - [Usage](https://github.com/itsomidho/clawd-statusbar/wiki/Usage)
